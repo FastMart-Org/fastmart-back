@@ -1,0 +1,1 @@
+package com.org.FastSmart.rental.repository;import com.org.FastSmart.rental.entity.RentalMedia;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*;public interface RentalMediaRepository extends JpaRepository<RentalMedia,UUID>{List<RentalMedia> findByListingIdOrderBySortOrderAsc(UUID id);void deleteByListingId(UUID id);}

@@ -1,0 +1,1 @@
+package com.org.FastSmart.saas.repository;import com.org.FastSmart.saas.entity.SaasSubscription;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*;public interface SaasSubscriptionRepository extends JpaRepository<SaasSubscription,UUID>{List<SaasSubscription> findByBuyerIdOrderByCreatedAtDesc(UUID id);}

@@ -1,0 +1,3 @@
+package com.org.FastSmart.commission.api;
+import java.math.BigDecimal;import java.time.Instant;import java.util.UUID;
+public final class CommissionApi{private CommissionApi(){}public record Transaction(UUID id,UUID storeId,String orderNumber,String productName,BigDecimal grossAmount,BigDecimal commissionAmount,BigDecimal netAmount,String status,Instant createdAt){public static Transaction of(com.org.FastSmart.commission.entity.CommissionRecord r){var item=r.getOrderItem();return new Transaction(r.getId(),r.getSellerStoreId(),item.getOrder().getOrderNumber(),item.getProductNameSnapshot(),r.getGrossAmount(),r.getCommissionAmount(),r.getNetAmount(),r.getStatus(),r.getCreatedAt());}}}

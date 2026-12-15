@@ -1,0 +1,1 @@
+package com.org.FastSmart.saas.repository;import com.org.FastSmart.saas.entity.SaasPlan;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*;public interface SaasPlanRepository extends JpaRepository<SaasPlan,UUID>{List<SaasPlan> findBySolutionIdAndActiveTrue(UUID id);List<SaasPlan> findBySolutionId(UUID id);}

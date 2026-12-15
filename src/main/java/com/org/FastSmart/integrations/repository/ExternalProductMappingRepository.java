@@ -1,0 +1,1 @@
+package com.org.FastSmart.integrations.repository;import com.org.FastSmart.integrations.entity.ExternalProductMapping;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*;public interface ExternalProductMappingRepository extends JpaRepository<ExternalProductMapping,UUID>{List<ExternalProductMapping> findByConnectionId(UUID id);}

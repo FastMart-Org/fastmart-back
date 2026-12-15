@@ -1,0 +1,3 @@
+package com.org.FastSmart.digital.repository;
+import java.util.*;import org.springframework.data.domain.*;import org.springframework.data.jpa.repository.JpaRepository;import com.org.FastSmart.digital.entity.DigitalProduct;
+public interface DigitalProductRepository extends JpaRepository<DigitalProduct,UUID>{boolean existsBySlug(String slug);List<DigitalProduct> findByStatus(String status);Optional<DigitalProduct> findBySlugAndStatus(String slug,String status);List<DigitalProduct> findByProviderIdOrderByCreatedAtDesc(UUID providerId);Page<DigitalProduct> findByStatus(String status,Pageable pageable);}

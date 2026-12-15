@@ -1,0 +1,1 @@
+package com.org.FastSmart.integrations.repository;import com.org.FastSmart.integrations.entity.SyncJob;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*;public interface SyncJobRepository extends JpaRepository<SyncJob,UUID>{Optional<SyncJob> findByIdAndConnectionOwnerId(UUID id,UUID owner);}

@@ -1,0 +1,3 @@
+package com.org.FastSmart.commission.repository;
+import java.time.Instant;import java.util.*;import org.springframework.data.jpa.repository.*;import org.springframework.data.repository.query.Param;import com.org.FastSmart.commission.entity.CommissionRule;
+public interface CommissionRuleRepository extends JpaRepository<CommissionRule,UUID>{@Query("select r from CommissionRule r where r.active=true and r.effectiveFrom<=:now and (r.effectiveTo is null or r.effectiveTo>:now) and ((r.scopeType='CATEGORY' and r.scopeKey=:category) or r.scopeType='PHYSICAL') order by case when r.scopeType='CATEGORY' then 0 else 1 end,r.effectiveFrom desc")List<CommissionRule> applicable(@Param("now")Instant now,@Param("category")String category);}

@@ -1,0 +1,1 @@
+package com.org.FastSmart.admin.repository;import com.org.FastSmart.admin.entity.AuditLog;import org.springframework.data.jpa.repository.JpaRepository;import org.springframework.data.domain.Pageable;import java.util.*;public interface AuditLogRepository extends JpaRepository<AuditLog,UUID>{List<AuditLog> findAllByOrderByOccurredAtDesc(Pageable page);}

@@ -1,0 +1,1 @@
+package com.org.FastSmart.service.repository;import com.org.FastSmart.service.entity.ProviderProfile;import org.springframework.data.jpa.repository.JpaRepository;import java.util.*;public interface ProviderProfileRepository extends JpaRepository<ProviderProfile,UUID>{Optional<ProviderProfile> findByUserId(UUID id);}
